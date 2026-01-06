@@ -1,0 +1,153 @@
+:root {
+    /* Background is now a very deep charcoal-red tint */
+    --bg: #120a0a; 
+    /* Cards are a dark matte red-black */
+    --card: #1c1111;
+    /* Headers are a slightly lighter, solid dark red */
+    --header: #261717;
+    /* Accent is now a bright, vibrant Crimson Red */
+    --accent: #ff4d4d;
+    /* Primary text stays white for readability */
+    --text: #ffffff;
+    /* Dimmed text gets a slight reddish-grey tint */
+    --dim: #b89494;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+}
+.nav-links a:hover { 
+    color: var(--accent); 
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    align-items: center;
+    background: rgba(13, 13, 22, 0.9);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { color: var(--accent); font-weight: bold; font-family: monospace; font-size: 1.2rem; }
+.nav-links a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 0.9rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+
+/* Layout Container */
+.container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+.content-block { margin-bottom: 60px; }
+
+/* Titles */
+.section-title { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; position: relative; }
+.section-title h2 { font-size: 1.8rem; }
+.section-title::after { content: ''; position: absolute; bottom: -8px; left: 0; width: 50px; height: 3px; background: var(--accent); }
+
+/* About Card */
+.about-card { 
+    background: var(--card); 
+    padding: 30px; 
+    border-radius: 12px; 
+    border: 1px solid rgba(255,255,255,0.05); 
+    color: var(--dim); 
+    transition: 0.3s;
+}
+.about-card:hover { border-color: rgba(124, 124, 255, 0.3); }
+.about-card strong { color: var(--accent); }
+
+/* Grid & Cards with Hover Effects */
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+.card { 
+    background: var(--card); 
+    border-radius: 12px; 
+    border: 1px solid rgba(255,255,255,0.05); 
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent);
+    /* Glow changed from purple to red */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), 
+                0 0 20px rgba(255, 77, 77, 0.2); 
+}
+
+.card-header { 
+    background: var(--header); 
+    padding: 12px 20px; 
+    color: var(--accent); 
+    font-size: 0.8rem; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+}
+
+.card-body { 
+    height: 200px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    padding: 20px; 
+}
+
+.card-body img { 
+    max-width: 100%; 
+    max-height: 100%; 
+    object-fit: contain; 
+    transition: transform 0.4s ease; 
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+}
+
+/* Image zoom on hover */
+.card:hover .card-body img { transform: scale(1.08); }
+
+.card-footer { background: var(--header); padding: 15px; text-align: center; font-size: 0.9rem; margin-top: auto; }
+
+/* Launch Options */
+.launch-section { 
+    background: var(--card); 
+    padding: 25px; 
+    border-radius: 12px; 
+    border: 1px solid rgba(255,255,255,0.05); 
+    margin-top: 40px; 
+    transition: 0.3s;
+}
+.about-card:hover, .launch-section:hover { 
+    border-color: rgba(255, 77, 77, 0.4); 
+}
+
+.code-box { 
+    background: #090910; 
+    padding: 15px 20px; 
+    border-radius: 8px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    font-family: monospace; 
+    color: var(--dim); 
+    margin-top: 15px; 
+}
+
+/* Footer */
+.contact-footer { text-align: center; padding: 60px 0; border-top: 1px solid rgba(255,255,255,0.05); }
+.contact-footer a { color: var(--text); font-size: 1.2rem; font-weight: bold; text-decoration: none; display: block; margin-top: 10px; }
+.contact-footer a:hover { color: var(--accent); }
+
+.copy-icon, .fa-copy {
+    cursor: pointer; /* Changes the mouse to a hand icon */
+    transition: transform 0.2s ease;
+}
+
+.fa-copy:active {
+    transform: scale(0.9); /* Makes the icon "shrink" slightly when clicked */
+}

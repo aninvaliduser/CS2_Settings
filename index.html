@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadit Patki | CS2 Setup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">&lt;Aadit Patki /&gt;</div>
+        <div class="nav-links">
+            <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+            <a href="#setup"><i class="fa-solid fa-desktop"></i> Setup</a>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <section id="about" class="content-block">
+            <div class="section-title">
+                <i class="fa-solid fa-user-graduate"></i>
+                <h2>About Me</h2>
+            </div>
+            <div class="about-card">
+                <p>
+                    I'm <strong>Aadit Patki</strong>, a first-year Computer Engineering student based in <strong>Pune</strong>. 
+                    I'm currently focused on mastering programming fundamentals and building efficient software. 
+                    When I'm not studying, I'm optimizing my CS2 performance and exploring the latest in PC hardware.
+                </p>
+            </div>
+        </section>
+
+        <section id="setup" class="content-block">
+            <div class="section-title">
+                <i class="fa-solid fa-gear"></i>
+                <h2>Setup</h2>
+            </div>
+
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-header"><i class="fa-solid fa-mouse"></i> Mouse</div>
+                    <div class="card-body">
+                        <img src="g304transparent.png" alt="Logitech G304">
+                    </div>
+                    <div class="card-footer">Logitech G304 White</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header"><i class="fa-solid fa-keyboard"></i> Keyboard</div>
+                    <div class="card-body">
+                        <img src="https://imgs.search.brave.com/ZLmQtbuIKNMd6TZ4zuhGxVOGlYb-yNDTiA9Vu5DTdoM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YW1rZXR0ZS5jb20v/Y2RuL3Nob3AvZmls/ZXMvbmV3bWVjaGFu/aWNhbEtleWJvYXJk/Ljk1MC5wbmc_dj0x/NzQ1NDg1NDAyJndp/ZHRoPTE1MDA" alt="Evofox">
+                    </div>
+                    <div class="card-footer">Evofox White</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header"><i class="fa-solid fa-headphones"></i> Headphones</div>
+                    <div class="card-body">
+                        <img src="https://imgs.search.brave.com/-zzoOwGTPQ4oDzZ_sDADcEIo9_jSm60LrAxaYJGD3Ss/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zbWNp/bnRlcm5hdGlvbmFs/LmluL2V4dHJhL2dh/bWluZy1hY2Nlc3Nv/cmllcy1nYWxsZXJ5/LzExNjg2NzI1ODk4/aHR0cHNfX19oeWJy/aXNtZWRpYXByb2Qu/YmxvYi5jb3JlLndp/bmRvd3MubmV0X3N5/cy1tYXN0ZXItcGhv/ZW5peC1pbWFnZXMt/Y29udGFpbmVyX2g0/MV9oMDVfOTM2ODcz/ODg1Njk5MF8yMjAy/MTgtYmxhY2tzaGFy/ay12Mi14LXdoaXRl/LTE1MDB4MTAwMC00/LmpwZw" alt="Razer">
+                    </div>
+                    <div class="card-footer">Blackshark V2 White</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header"><i class="fa-solid fa-microchip"></i> GPU</div>
+                    <div class="card-body">
+                        <img src="https://imgs.search.brave.com/Q5AUim9ViwxvdbUb_eJ808ZVnCj4SQwJpb8j72rRG3g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/dGVyYWJ5dGVzaG9w/LmNvbS5ici9wcm9k/dXRvL2cvcGxhY2Et/ZGUtdmlkZW8tbXNp/LW52aWRpYS1nZWZv/cmNlLXJ0eC00MDYw/LXRpLWdhbWluZy14/LXNsaW0td2hpdGUt/MTZnYi1nZGRyNi1k/bHNzLXJheS10cmFj/aW5nLTkxMi12NTE3/LTAwMV8xNzkyMDYu/cG5n" alt="4060">
+                    </div>
+                    <div class="card-footer">RTX 4060 ti</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="launch-section">
+            <div class="section-title small">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Launch Options</h3>
+            </div>
+            <div class="code-box">
+                <code>-vulcan -high -novid -allow_third_party_software</code>
+                <i class="fa-regular fa-copy"></i>
+            </div>
+        </div>
+
+        <footer id="contact" class="contact-footer">
+            <p>Get in touch</p>
+            <a href="mailto:aaditcoolz010@gmail.com">aaditcoolz010@gmail.com</a>
+        </footer>
+
+    </div>
+<script>
+        document.querySelector('.fa-copy').addEventListener('click', function() {
+            // Get the text from the <code> tag
+            const codeText = document.querySelector('.code-box code').innerText;
+            
+            // Copy it to the clipboard
+            navigator.clipboard.writeText(codeText).then(() => {
+                // Visual feedback: Change the icon briefly
+                const icon = this;
+                icon.classList.remove('fa-regular', 'fa-copy');
+                icon.classList.add('fa-solid', 'fa-check');
+                icon.style.color = '#7cff7c'; // Turn green
+
+                setTimeout(() => {
+                    icon.classList.remove('fa-solid', 'fa-check');
+                    icon.classList.add('fa-regular', 'fa-copy');
+                    icon.style.color = ''; // Reset color
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</body>
+</html>
